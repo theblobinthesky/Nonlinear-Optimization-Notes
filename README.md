@@ -1,1 +1,1 @@
-# Nonlinear-Optimization-Notes
+Notes from the lecture *Optimization* at the University of Passau during WS25/26.
